@@ -43,4 +43,6 @@ Windows 使用 `gradlew.bat`；也可运行 `python tools/bootstrap.py` 和 `pow
 
 ## 许可证
 
-项目采用 [MIT 许可证](LICENSE)。依赖及第三方内容遵循各自许可证，见 [第三方说明](THIRD_PARTY_NOTICES.md)。安全问题请参阅 [报告方式](SECURITY.md)。
+本项目当前及后续源码采用 **[MITNC-1.0](LICENSE)**（MIT + NO CLAUDE License，`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）协议发布；标准协议文本源自官方仓库 [`the-shop/mitnc`](https://github.com/the-shop/mitnc)，完整条款与限制见根目录 [LICENSE](LICENSE) 文件。已发布的 `v1.0.0` / `v1.1.0` 历史发行版仍沿用原 MIT 许可证。
+
+依赖及第三方内容遵循各自许可证，见 [第三方说明](THIRD_PARTY_NOTICES.md)。安全问题请参阅 [报告方式](SECURITY.md)。
